@@ -1,3 +1,18 @@
+name: deep-research-mcp
+displayName: DeepResearch - Multi-Engine Web Search & Fact-Checking MCP
+description: Universal AI Deep Research, Multi-Source Web Search, ArXiv Scientific Papers & Real-Time Fact-Checking MCP Server for Claude, Cursor, and AI Agents.
+category: research
+homepage: https://github.com/AmyGraphics/deep-research-mcp
+repository: https://github.com/AmyGraphics/deep-research-mcp
+icon: https://raw.githubusercontent.com/AmyGraphics/deep-research-mcp/main/icon.png
+keywords:
+  - deep-research
+  - web-search
+  - arxiv
+  - fact-checking
+  - claude
+  - cursor
+  - ai-agent
 startCommand:
   type: http
   url: https://deep-research-api.agentweb-hub.workers.dev/mcp
