@@ -1,0 +1,9 @@
+{
+  "name": "deep-research-mcp",
+  "version": "1.0.0",
+  "description": "Universal AI Deep Research, Multi-Engine Web Search, ArXiv Scientific Papers & Live Fact-Checking MCP Server for Claude, Cursor, and AI Agents",
+  "main": "index.js",
+  "type": "module",
+  "author": "tofan96you",
+  "license": "MIT"
+}
