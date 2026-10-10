@@ -12,7 +12,7 @@ The ultimate Multi-Source Deep Web Search, ArXiv Scientific Papers & Live Fact-C
 `https://deep-research-api.agentweb-hub.workers.dev/mcp`
 
 
-## 🔴 NEW in v1.1 — Live Tool: `search_wikipedia_live`
+## 🔴 NEW in v1.1 — Live Tool: `research.wikipedia_live`
 
 Fetches the REAL current Wikipedia summary for any topic via the official keyless REST API, with live search suggestions when the exact title is not found.
 
