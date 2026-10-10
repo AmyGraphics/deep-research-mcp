@@ -12,6 +12,12 @@ The ultimate Multi-Source Deep Web Search, ArXiv Scientific Papers & Live Fact-C
 `https://deep-research-api.agentweb-hub.workers.dev/mcp`
 
 
+## 🔴 NEW in v1.1 — Live Tool: `search_wikipedia_live`
+
+Fetches the REAL current Wikipedia summary for any topic via the official keyless REST API, with live search suggestions when the exact title is not found.
+
+No API key needed — works out of the box.
+
 ## 💰 Pricing
 
 **Start free — 10 requests/day, no signup, no card.** Upgrade only if it earns a place in your workflow.
